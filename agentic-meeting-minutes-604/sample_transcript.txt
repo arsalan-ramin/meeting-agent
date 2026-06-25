@@ -1,0 +1,16 @@
+Date: 2026-06-20
+Attendees: Maya, Jordan, Alex, Priya
+
+Maya: We need to finalize the Q3 onboarding rollout timeline by Friday.
+Jordan: The engineering handoff is blocked on API schema review.
+Alex: I can own the review and send updates by tomorrow afternoon.
+Priya: We should document customer feedback themes in one page.
+
+Action: Alex to complete API schema review by 2026-06-21.
+Action: Maya to publish rollout timeline by 2026-06-24.
+Next Step: Priya to prepare feedback summary notes.
+
+Meeting notes:
+- Team aligned on release scope.
+- Risk: delayed schema approval may shift rollout by 2 days.
+- Decision: proceed with phased rollout.
